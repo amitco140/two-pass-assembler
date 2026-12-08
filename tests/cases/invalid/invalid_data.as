@@ -1,0 +1,5 @@
+MAIN: hlt
+BADBYTE: .db -129,128
+BADHALF: .dh -32769,32768
+BADWORD: .dw -2147483649,2147483648
+BADSTRING: .asciz "missing end quote

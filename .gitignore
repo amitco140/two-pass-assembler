@@ -1,0 +1,23 @@
+# Build outputs
+build/
+/assembler
+*.o
+*.a
+
+# Assignment-generated files
+*.am
+*.ob
+*.ent
+*.ext
+
+# Generated case outputs
+tests/output/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
